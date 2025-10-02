@@ -1,0 +1,11 @@
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\bin\Numerator.exe.manifest
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\bin\Numerator.application
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\bin\Numerator.exe
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\bin\Numerator.xml
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\ResolveAssemblyReference.cache
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\Numerator.Form1.resources
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\numerator.vbproj.GenerateResource.Cache
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\Numerator.exe.manifest
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\Numerator.application
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\Numerator.exe
+C:\Users\David\Documents\Visual Studio 2008\Projects\numerator\Proyecto1.NET\obj\Release\Numerator.xml

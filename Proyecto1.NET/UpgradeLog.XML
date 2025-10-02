@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="numerator">
+</Property><Property Name="Solution File" Value="C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.NET\numerator.sln">
+</Property><Property Name="User Options File" Value="C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.NET\numerator.suo">
+</Property><Property Name="Date" Value="martes, 14 de agosto de 2012">
+</Property><Property Name="Time" Value="18:37">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="numerator.sln" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.sln">
+</Event><Event ErrorLevel="0" Project="" Source="numerator.suo" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.suo">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.vbproj" Description="Project file successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.vbproj">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.vbproj.user" Description="Project user file successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.vbproj.user">
+</Event><Event ErrorLevel="0" Project="numerator" Source="AssemblyInfo.vb" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\AssemblyInfo.vb">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.Designer.vb" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.Designer.vb">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.vb" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.vb">
+</Event><Event ErrorLevel="0" Project="numerator" Source="_UpgradeReport.htm" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\_UpgradeReport.htm">
+</Event><Event ErrorLevel="0" Project="numerator" Source="123-9A.ICO" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\123-9A.ICO">
+</Event><Event ErrorLevel="0" Project="numerator" Source="1317289682_Real One.ico" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\1317289682_Real One.ico">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.resX" Description="File successfully backed up as C:\Users\David\Documents\Visual Studio 2010\Projects\numerator\Proyecto1.4.NET\Backup\numerator.resX">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="numerator" Source="numerator.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="numerator.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="numerator.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="numerator" Source="numerator.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
